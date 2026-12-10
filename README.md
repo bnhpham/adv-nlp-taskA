@@ -33,14 +33,12 @@ F1, precision and recall refer to the positive class (ADE). Fine-tuned models us
 | Model | Accuracy | Balanced Acc. | Precision | Recall | F1 | F1 de | F1 en | F1 fr | F1 ja | F1 ru | F1 zh |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Baseline: n-gram TF-IDF + Logistic Regression | 0.911 | 0.817 | 0.390 | 0.709 | 0.503 | 0.494 | 0.552 | 0.427 | 0.338 | 0.510 | 0.744 |
-| Baseline: Qwen3.8-27B with Few-Shot Prompting* | 0.959 | 0.815 | 0.669 | 0.651 | 0.660 | 0.576 | 0.690 | 0.739 | 0.546 | 0.658 | 0.918 |
-| XLM-RoBERTa Large (GTX 1660 Ti) | 0.959 | 0.850 | 0.659 | 0.724 | 0.690 | 0.643 | 0.735 | 0.720 | 0.584 | 0.679 | 0.935 |
-| XLM-RoBERTa Large (Kaggle)**  | 0.963 | | 0.699 | 0.719 | 0.709 | | | | | | |
-| Hy-MT2-7B + DeBERTa-v3 Large**  | 0.965 | 0.856 | 0.714 | 0.732 | **0.723** | 0.652 | 0.785 | 0.769 | 0.639 | 0.708 | 0.932 |
+| Baseline: Qwen3.8-27B with Few-Shot Prompting | 0.959 | 0.818 | 0.687 | 0.656 | 0.671 | 0.627 | 0.716 | **0.776** | 0.582 | 0.652 | 0.914 |
+| XLM-RoBERTa Large (GTX 1660 Ti) | 0.959 | 0.850 | 0.659 | 0.724 | 0.690 | 0.643 | 0.735 | 0.720 | 0.584 | 0.679 | **0.935** |
+| XLM-RoBERTa Large (Kaggle)*  | 0.963 | | 0.699 | 0.719 | 0.709 | | | | | | |
+| Hy-MT2-7B + DeBERTa-v3 Large*  | **0.965** | **0.856** | **0.714** | **0.732** | **0.723** | **0.652** | **0.785** | 0.769 | **0.639** | **0.708** | 0.932 |
 
-\* Evaluated on 6,369 of the 8,033 dev posts so far (the API allows 800 requests per day).
-
-\*\* Preliminary results as the models are currently being further trained. Other hyperparameters or seeds might be tested in the near future, so the result might change.
+\* Preliminary results as the models are currently being further trained. Other hyperparameters or seeds might be tested in the near future, so the result might change.
 
 ## Results on the Test Data
 
