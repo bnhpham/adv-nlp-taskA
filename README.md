@@ -37,7 +37,7 @@ F1, precision and recall refer to the positive class (ADE). Fine-tuned models us
 | Baseline: GPT-6-luna Few-Shot | 0.940 | **0.877** | 0.518 | **0.805** | 0.631 | 0.538 | 0.650 | 0.625 | 0.560 | 0.632 | **0.938** |
 | Baseline: Qwen3.8-27B Few-Shot | 0.959 | 0.818 | 0.687 | 0.656 | 0.671 | 0.627 | 0.716 | **0.776** | 0.582 | 0.652 | 0.914 |
 | XLM-RoBERTa Large (GTX 1660 Ti) | 0.959 | 0.850 | 0.659 | 0.724 | 0.690 | 0.643 | 0.735 | 0.720 | 0.584 | 0.679 | 0.935 |
-| XLM-RoBERTa Large (Kaggle)*  | 0.963 | | 0.699 | 0.719 | 0.709 | | | | | | |
+| XLM-RoBERTa Large (Kaggle)  | 0.963 | 0.849 | 0.699 | 0.719 | 0.709 | 0.600 | 0.760 | **0.776** | 0.623 | 0.699 | 0.933 |
 | Hy-MT2-7B + DeBERTa-v3 Large*  | **0.965** | 0.856 | **0.714** | 0.732 | **0.723** | **0.652** | **0.785** | 0.769 | **0.639** | **0.708** | 0.932 |
 
 \* Preliminary results as the models are currently being further trained. Other hyperparameters or seeds might be tested in the near future, so the result might change.
